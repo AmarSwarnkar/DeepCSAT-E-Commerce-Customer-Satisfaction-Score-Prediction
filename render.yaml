@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: deepcsat-dashboard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
