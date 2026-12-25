@@ -1,0 +1,23 @@
+.network-card { margin-top: 18px; }
+.network-scroll { overflow-x: auto; }
+#network-svg { width: 100%; min-width: 760px; display: block; background: #f6f9fc; border-radius: 12px; }
+.network-edge { fill: none; stroke: #9eb4c8; stroke-width: .65; opacity: .23; }
+.network-flow { fill: none; stroke: #168b9b; stroke-width: 1.6; opacity: .2; stroke-dasharray: 3 14; }
+.playing .network-flow { animation: tensor-flow 1.1s linear infinite; }
+.active-links .network-edge { stroke: #168b9b; opacity: .55; }
+.active-links .network-flow { opacity: .85; }
+.network-layer { opacity: .65; transition: opacity .35s; }
+.network-layer.active-layer { opacity: 1; }
+.network-title { fill: #17263c; font: 700 13px system-ui, sans-serif; }
+.network-caption { fill: #52667c; font: 11px system-ui, sans-serif; }
+.network-controls { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 12px 0; }
+.network-controls input { width: min(260px, 80%); padding: 0; margin: 0; }
+.network-detail { background: #eaf4f5; border-radius: 8px; padding: 10px 14px; }
+.timing-row { display: grid; grid-template-columns: minmax(125px, 1fr) 2fr 85px; gap: 10px; align-items: center; margin: 8px 0; }
+.timing-row .track { height: 10px; }
+.timing-row .fill { background: #168b9b; }
+@keyframes tensor-flow { to { stroke-dashoffset: -34; } }
+@media (prefers-reduced-motion: reduce) {
+  .playing .network-flow { animation: none; }
+  .network-layer { transition: none; }
+}
