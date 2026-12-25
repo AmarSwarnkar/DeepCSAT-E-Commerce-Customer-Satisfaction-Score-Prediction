@@ -1,4 +1,4 @@
-# DeepCSAT Dashboard
+# DeepCSAT: E-Commerce Customer Satisfaction Score Prediction
 
 Local research dashboard for predicting customer satisfaction using the frozen
 Experiment A neural network. It displays sampled tensor activations, layer

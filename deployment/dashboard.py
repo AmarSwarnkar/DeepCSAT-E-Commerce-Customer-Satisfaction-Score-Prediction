@@ -146,7 +146,7 @@ ol{{padding-left:23px;margin-bottom:0}}li{{padding:5px 0}}li strong{{color:#116b
 {NETWORK_CSS}
 .compute-table{{width:100%;border-collapse:collapse;font-size:14px}}.compute-table th,.compute-table td{{text-align:left;padding:7px;border-bottom:1px solid #dce4ee}}
 </style></head><body><header><div class="eyebrow">DeepCSAT · Local research dashboard</div>
-<h1>Customer satisfaction prediction</h1><p>Frozen ANN Experiment A · Five-class inference</p></header>
+<h1>DeepCSAT: E-Commerce Customer Satisfaction Score Prediction</h1><p>Frozen ANN Experiment A · Five-class inference</p></header>
 <main><div class="note">Research prototype. Final test accuracy is below the majority baseline. Use this dashboard for demonstration and aggregate exploration.</div>
 <div class="metrics"><div class="metric"><span class="muted">Final test accuracy</span><b>{METRICS["accuracy"]:.2%}</b></div>
 <div class="metric"><span class="muted">Balanced accuracy</span><b>{METRICS["balanced_accuracy"]:.2%}</b></div>
